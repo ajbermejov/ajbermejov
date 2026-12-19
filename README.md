@@ -1,51 +1,42 @@
-# AI reliability & verification
+## AI reliability & verification
 
-I’m **Alejandro Bermejo**. I build open-source tools that help developers check AI-generated answers and coding agents’ claims against evidence.
-
-My work focuses on a simple question.
-
-**How can we independently verify what an AI system tells us?**
+I’m Alejandro Bermejo. I build open-source tools that help developers verify claims made by AI assistants. Both tools run locally without API keys.
 
 ### [Caseflip](https://github.com/ajbermejov/caseflip) · Unit tests for AI answers
 
-Two AI answers say a CSV export uses `UTC`. One cites the export specification. The other cites a dashboard setting.
+Two AI answers say a CSV export uses `UTC`. One cites the export spec. The other cites a dashboard setting. **Which answer would you ship?**
 
-**Which answer would you ship?**
+Compare two saved answers before and after a prompt or skill change. Check values, citations and task boundaries separately. Replay the test with Node.js.
 
-Compare saved AI responses before and after a prompt or skill change. Check values, citations and task boundaries separately.
+[Try the example](https://ajbermejov.github.io/caseflip/?lang=en) · [Test your own answer](https://ajbermejov.github.io/caseflip/?lang=en#case) · [Find a first issue](https://github.com/ajbermejov/caseflip/contribute)
 
-[Try the example](https://ajbermejov.github.io/caseflip/?lang=en) · [Explore the repository](https://github.com/ajbermejov/caseflip) · [Contribute](https://github.com/ajbermejov/caseflip/contribute)
+### [Suiteproof](https://github.com/ajbermejov/suiteproof) · Find missing tests in JUnit reports
 
-### [Suiteproof](https://github.com/ajbermejov/suiteproof) · Verify test results reported by AI coding agents
+Your coding agent reports 120 passing tests, just like the previous run. **Were they the same 120 tests?**
 
-Your AI coding agent says all 120 tests passed.
+Compare two JUnit XML reports offline in your browser or terminal. In the example, only 94 tests match. With 26 new tests and 26 missing, you can’t confirm that the full suite passed.
 
-**Were they the same 120?**
-
-Compare two JUnit XML reports to identify missing tests, unexpected additions and changes to selected test files. Run everything offline in your browser or terminal.
-
-[Download the public preview](https://github.com/ajbermejov/suiteproof/releases/tag/v0.1.0-rc.6) · [Explore the repository](https://github.com/ajbermejov/suiteproof) · [Validation](https://github.com/ajbermejov/suiteproof/tree/main/validation)
-
-### Research interests
-
-- AI reliability and independent verification
-- Evidence-based evaluation of AI outputs
-- Coding agent evaluation
-- Software testing and reproducibility
+[Public preview (v0.1.0-rc.6)](https://github.com/ajbermejov/suiteproof/releases/tag/v0.1.0-rc.6) · [Contribute a test case](https://github.com/ajbermejov/suiteproof/blob/main/CONTRIBUTING.md)
 
 <details>
 <summary>Español · Fiabilidad y verificación de IA</summary>
 
-Soy **Alejandro Bermejo**. Desarrollo herramientas de código abierto para contrastar las respuestas de la inteligencia artificial y las afirmaciones de los agentes de programación con la evidencia disponible.
+Soy Alejandro Bermejo. Creo herramientas de código abierto que ayudan a los desarrolladores a comprobar lo que afirman los asistentes de IA. Ambas funcionan en local y sin claves de API.
 
-**¿Cómo podemos verificar de forma independiente lo que nos dice un sistema de IA?**
+### [Caseflip](https://github.com/ajbermejov/caseflip/blob/main/docs/es.md) · Pruebas unitarias para respuestas de IA
 
-**[Caseflip](https://github.com/ajbermejov/caseflip)** permite comparar respuestas de IA y comprobar datos, citas y límites de la tarea.
+Dos respuestas coinciden en que un CSV usa `UTC`. Una cita la especificación de exportación y la otra, la configuración de un panel. **¿Cuál aceptarías?**
 
-[Probar el ejemplo](https://ajbermejov.github.io/caseflip/?lang=es)
+Compara dos respuestas guardadas antes y después de cambiar un prompt o una skill. Comprueba los datos, las citas y los límites de la tarea por separado. Puedes repetir la prueba con Node.js.
 
-**[Suiteproof](https://github.com/ajbermejov/suiteproof)** permite comprobar si las pruebas que un agente de programación afirma haber superado corresponden a las que se esperaba ejecutar.
+[Probar el ejemplo](https://ajbermejov.github.io/caseflip/?lang=es) · [Crear tu caso](https://ajbermejov.github.io/caseflip/?lang=es#case) · [Colaborar](https://github.com/ajbermejov/caseflip/contribute)
 
-[Descargar la versión preliminar](https://github.com/ajbermejov/suiteproof/releases/tag/v0.1.0-rc.6)
+### [Suiteproof](https://github.com/ajbermejov/suiteproof/blob/main/docs/es.md) · Detecta pruebas ausentes en informes JUnit
+
+Tu agente de IA dice que han pasado 120 pruebas, igual que en la ejecución anterior. **¿Eran las mismas 120?**
+
+Compara dos informes JUnit XML sin conexión desde el navegador o la terminal. En el ejemplo, solo coinciden 94 pruebas. Hay 26 nuevas y faltan 26 de las previstas, así que no se puede confirmar que haya pasado toda la batería.
+
+[Versión preliminar (v0.1.0-rc.6)](https://github.com/ajbermejov/suiteproof/releases/tag/v0.1.0-rc.6) · [Aportar un caso de prueba](https://github.com/ajbermejov/suiteproof/blob/main/CONTRIBUTING.md)
 
 </details>
