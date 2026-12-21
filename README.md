@@ -16,7 +16,7 @@ Your coding agent reports 120 passing tests, just like the previous run. **Were 
 
 Compare two JUnit XML reports offline in your browser or terminal. In the example, only 94 tests match. With 26 new tests and 26 missing, you can’t confirm that the full suite passed.
 
-[Public preview (v0.1.0-rc.6)](https://github.com/ajbermejov/suiteproof/releases/tag/v0.1.0-rc.6) · [Contribute a test case](https://github.com/ajbermejov/suiteproof/blob/main/CONTRIBUTING.md)
+[Try the web demo](https://ajbermejov.github.io/suiteproof/?lang=en) · [Public preview (v0.1.0-rc.6)](https://github.com/ajbermejov/suiteproof/releases/tag/v0.1.0-rc.6) · [Contribute a test case](https://github.com/ajbermejov/suiteproof/blob/main/CONTRIBUTING.md)
 
 <details>
 <summary>Español · Fiabilidad y verificación de IA</summary>
@@ -37,6 +37,6 @@ Tu agente de IA dice que han pasado 120 pruebas, igual que en la ejecución ante
 
 Compara dos informes JUnit XML sin conexión desde el navegador o la terminal. En el ejemplo, solo coinciden 94 pruebas. Hay 26 nuevas y faltan 26 de las previstas, así que no se puede confirmar que haya pasado toda la batería.
 
-[Versión preliminar (v0.1.0-rc.6)](https://github.com/ajbermejov/suiteproof/releases/tag/v0.1.0-rc.6) · [Aportar un caso de prueba](https://github.com/ajbermejov/suiteproof/blob/main/CONTRIBUTING.md)
+[Probar la demo web](https://ajbermejov.github.io/suiteproof/?lang=es) · [Versión preliminar (v0.1.0-rc.6)](https://github.com/ajbermejov/suiteproof/releases/tag/v0.1.0-rc.6) · [Aportar un caso de prueba](https://github.com/ajbermejov/suiteproof/blob/main/CONTRIBUTING.md)
 
 </details>
