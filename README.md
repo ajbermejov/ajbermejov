@@ -1,17 +1,21 @@
 # Alejandro Jesús Bermejo Valdés
 
-Independent researcher · Investigador independiente · [ORCID](https://orcid.org/0000-0002-8407-487X)
+[ORCID · 0000-0002-8407-487X](https://orcid.org/0000-0002-8407-487X)
 
 <details lang="es">
 <summary><strong>Leer en español</strong></summary>
 
-## Electrocardiografía computacional
+<a name="electrocardiografía-computacional"></a>
 
-### [MULE-M](https://github.com/ajbermejov/MULE-M) · Laboratorio multiescala de electrocardiografía
+Investigador en electrocardiografía computacional, centrado en los desafíos actuales de la modelización cardíaca y la interpretación del ECG.
 
-**¿Cómo se refleja la actividad eléctrica de las células cardíacas en un ECG de 12 derivaciones?**
+## [MULE-M](https://github.com/ajbermejov/MULE-M) · Laboratorio multiescala de electrocardiografía
 
-Creé MULE-M para la investigación y la docencia. Sus 20 módulos interactivos permiten seguir un latido simulado desde la célula hasta el ECG. En uno de los experimentos puedes comparar tres perfiles celulares sin cambiar la geometría de los ventrículos.
+Creé MULE-M para la investigación y la docencia. Sus 20 módulos interactivos permiten seguir un latido simulado desde la célula cardíaca hasta las 12 derivaciones del ECG.
+
+**¿Puede una señal bipolar cambiar de forma y conservar su área neta?** Modifica la secuencia de activación en [Gradiente ventricular en cuatro pasos](https://ajbermejov.github.io/MULE-M/guia.html#svg-es).
+
+El [comparador de 88 pares de latidos](https://ajbermejov.github.io/MULE-M/ord.html?lang=es#pairs) reúne cuatro series simuladas con el modelo de O’Hara–Rudy. Cada par muestra la condición basal y la intervención para el mismo número de latido y el mismo polo de estimulación.
 
 [Abrir el laboratorio](https://ajbermejov.github.io/MULE-M/) · [Comparar tres perfiles celulares](https://ajbermejov.github.io/MULE-M/identificabilidad.html?lang=es&mode=cell) · [Explorar la investigación](https://github.com/ajbermejov/MULE-M/blob/main/CIENCIA.md) · [Versiones](https://github.com/ajbermejov/MULE-M/releases)
 
@@ -37,13 +41,17 @@ Compara dos informes JUnit XML sin conexión desde el navegador o la terminal. E
 
 </details>
 
-## Computational electrocardiography
+<a name="computational-electrocardiography"></a>
 
-### [MULE-M](https://github.com/ajbermejov/MULE-M) · Multiscale Laboratory for Electrocardiography
+Researcher in computational electrocardiography, focused on current challenges in cardiac modelling and ECG interpretation.
 
-**How does the electrical activity of heart cells shape a 12-lead ECG?**
+## [MULE-M](https://github.com/ajbermejov/MULE-M) · Multiscale Laboratory for Electrocardiography
 
-I built MULE-M for research and teaching. Its 20 interactive modules let you follow a simulated heartbeat from cell to ECG. In one experiment, you can compare three cell profiles while keeping the ventricular geometry fixed.
+I built MULE-M for research and teaching. Its 20 interactive modules let you follow a simulated heartbeat from a cardiac cell to all 12 ECG leads.
+
+**Can a bipolar signal change shape and still have the same net area?** Try changing the activation sequence in [Ventricular gradient in four steps](https://ajbermejov.github.io/MULE-M/guia.html#svg-en).
+
+[Compare 88 pairs of beats](https://ajbermejov.github.io/MULE-M/ord.html?lang=en#pairs) from four simulations with the O’Hara–Rudy model. Each pair shows baseline and intervention results for the same beat number and pacing site.
 
 [Open the lab](https://ajbermejov.github.io/MULE-M/?lang=en) · [Compare three cell profiles](https://ajbermejov.github.io/MULE-M/identificabilidad.html?lang=en&mode=cell) · [Explore the research](https://github.com/ajbermejov/MULE-M/blob/main/CIENCIA.md#english) · [Releases](https://github.com/ajbermejov/MULE-M/releases)
 
