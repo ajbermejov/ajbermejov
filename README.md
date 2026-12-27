@@ -9,7 +9,7 @@
 
 Investigador en electrocardiografía computacional, centrado en los desafíos actuales de la modelización cardíaca y la interpretación del ECG.
 
-## [MULE-M](https://github.com/ajbermejov/MULE-M) · Laboratorio multiescala de electrocardiografía
+## [MULE-M](https://github.com/ajbermejov/MULE-M) — Multiscale Laboratory for Electrocardiology – Modeling
 
 Creé MULE-M para la investigación y la docencia. Sus 20 módulos interactivos permiten seguir un latido simulado desde la célula cardíaca hasta las 12 derivaciones del ECG.
 
@@ -43,9 +43,9 @@ Compara dos informes JUnit XML sin conexión desde el navegador o la terminal. E
 
 <a name="computational-electrocardiography"></a>
 
-Researcher in computational electrocardiography, focused on current challenges in cardiac modelling and ECG interpretation.
+Researcher in computational electrocardiography, focused on current challenges in cardiac modeling and ECG interpretation.
 
-## [MULE-M](https://github.com/ajbermejov/MULE-M) · Multiscale Laboratory for Electrocardiography
+## [MULE-M](https://github.com/ajbermejov/MULE-M) — Multiscale Laboratory for Electrocardiology – Modeling
 
 I built MULE-M for research and teaching. Its 20 interactive modules let you follow a simulated heartbeat from a cardiac cell to all 12 ECG leads.
 
