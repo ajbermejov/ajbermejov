@@ -1,35 +1,20 @@
 # Alejandro Jesús Bermejo Valdés
 
-[Personal website](https://ajbermejov.github.io/) | [Research](https://ajbermejov.github.io/research.html) | [Publications and data](https://ajbermejov.github.io/publications.html) | [Software](https://ajbermejov.github.io/software.html) | [CVs](https://ajbermejov.github.io/experience.html#cv) | [Contact](https://ajbermejov.github.io/contact.html)
+[Personal website](https://ajbermejov.github.io/) | [Research](https://ajbermejov.github.io/research.html) | [Publications and data](https://ajbermejov.github.io/publications.html) | [Software](https://ajbermejov.github.io/software.html) | [Methods and collaboration](https://ajbermejov.github.io/experience.html) | [Propose a study](https://ajbermejov.github.io/contact.html#replication)
 
 [ORCID](https://orcid.org/0000-0002-8407-487X) | [Google Scholar](https://scholar.google.com/citations?user=PV-v9-gAAAAJ&hl=en) | [ResearchGate](https://www.researchgate.net/profile/Alejandro-Bermejo-Valdes) | [LinkedIn](https://www.linkedin.com/in/alejandro-bermejo-40411b183/)
 
 <a name="computational-electrocardiography"></a>
 
-I provide prehospital care as an emergency physician with the 061 service in La Rioja, Spain. My research in computational electrocardiology focuses on how the same cardiac electrical event can produce different waveforms across ECG leads.
+I study how ECG waveforms vary across leads. I developed [MULE-M](https://mule-m.org/) to simulate the 12-lead ECG and compare model predictions with recorded signals.
 
-I reconstruct ECG waveforms in three dimensions from the precordial leads. In my [study of the J wave](https://doi.org/10.1016/j.jelectrocard.2026.154191), I found that a distinct J wave in V6 could appear as slurring at the end of the QRS complex when I rotated the reconstructed loop. The [figures and analysis code](https://doi.org/10.17632/myhw9rcjp3.3) are available on Mendeley Data.
+## Research topics
 
-<details lang="es">
-<summary>Leer en español</summary>
-
-<a name="electrocardiografía-computacional"></a>
-
-Trabajo como médico de urgencias extrahospitalarias en el 061 de La Rioja. Mi investigación en electrocardiología computacional se centra en cómo cambia la morfología del ECG según la derivación y el ángulo de observación.
-
-A partir de las derivaciones precordiales reconstruyo las ondas del ECG en tres dimensiones. En el [estudio sobre la onda J](https://doi.org/10.1016/j.jelectrocard.2026.154191), al rotar un mismo bucle observé que una onda J bien definida en V6 podía aparecer como un empastamiento de la porción terminal del QRS en otra proyección. Los [datos del estudio](https://doi.org/10.17632/myhw9rcjp3.3) permiten examinar estas rotaciones.
-
-<a name="mule-m--laboratorio-multiescala-de-electrocardiografía"></a>
-
-### El laboratorio MULE-M
-
-Desarrollé [MULE-M](https://mule-m.org/) para investigar y enseñar cómo se genera el ECG de 12 derivaciones a partir de la actividad eléctrica cardíaca. En un [experimento con cinco ECG de PTB-XL](https://mule-m.org/contribute.html), el orden de los modelos KCL 01 y Gerach se invirtió al incluir cuatro derivaciones adicionales en el cálculo del error, sin cambiar las predicciones.
-
-La [última versión del laboratorio](https://github.com/ajbermejov/MULE-M/releases/latest) está disponible en GitHub. Zenodo conserva por separado el [software](https://doi.org/10.5281/zenodo.25685018) y el [manual científico](https://doi.org/10.5281/zenodo.25685020) de la versión 1.8.1.
-
-También estudio las [álgebras reales de dimensión tres](https://arxiv.org/abs/2610.12483) y las [clausuras de órbitas de álgebras con unidad](https://arxiv.org/abs/2612.07050). Los enlaces a los artículos, los datos y el código se recogen a continuación.
-
-</details>
+| Study | Finding |
+| --- | --- |
+| [Three-dimensional electrocardiography](https://ajbermejov.github.io/three-dimensional-ecg.html) | Rotating the loop reconstructed from V1 and V6 revealed a distinct J wave in all six ECGs with terminal QRS slurring in V6. |
+| [The forward problem of electrocardiography](https://ajbermejov.github.io/forward-ecg-modeling.html) | In five PTB-XL recordings, adding leads III, aVR, aVL, and aVF reversed the ranking of two cardiac models without changing their predictions. |
+| [ECG delineation from leads V1 and V6](https://ajbermejov.github.io/ecg-waveform-delineation.html) (preprint) | In 70 patients, the mean absolute error relative to cardiologists’ annotations was 9.66 ms at QRS offset and 30.35 ms at T-wave offset. |
 
 ## Selected publications in the *Journal of Electrocardiology*
 
@@ -42,9 +27,9 @@ También estudio las [álgebras reales de dimensión tres](https://arxiv.org/abs
 
 ## MULE-M
 
-I developed [MULE-M (Multiscale Laboratory for Electrocardiology – Modeling)](https://mule-m.org/) for research and teaching. Its [20 interactive modules](https://ajbermejov.github.io/MULE-M/?lang=en) trace a simulated heartbeat from the action potential of a single cardiac cell to the 12-lead ECG.
+MULE-M (*Multiscale Laboratory for Electrocardiology – Modeling*) has [20 interactive modules](https://ajbermejov.github.io/MULE-M/?lang=en) on cardiac electrophysiology, from single-cell action potentials to the 12-lead ECG.
 
-I used five ECGs from PTB-XL to examine how lead selection affects the comparison of two cardiac models. With leads I, II, and V1–V6, KCL 01 had a lower pooled root mean square error than Gerach. Adding III, aVR, aVL, and aVF reversed the ranking even though the model predictions were unchanged. The [data and protocol](https://mule-m.org/contribute.html) allow others to repeat the analysis and vary the weight assigned to those four leads.
+In the [model comparison](https://ajbermejov.github.io/forward-ecg-modeling.html#comparison), KCL 01 had the lower pooled root mean square error for leads I, II, and V1–V6. Gerach had the lower error across all 12 leads. The [replication protocol](https://mule-m.org/contribute.html#replication) describes how to repeat the comparison after omitting each recording in turn.
 
 The [ventricular gradient exercise](https://ajbermejov.github.io/MULE-M/guia.html#svg-en) examines how changes in activation sequence affect the shape and net area of a bipolar signal. You can also [compare 88 pairs of simulated beats](https://ajbermejov.github.io/MULE-M/ord.html?lang=en#pairs) or [examine how three ventricular cell profiles affect the T wave](https://ajbermejov.github.io/MULE-M/identificabilidad.html?lang=en&mode=cell).
 
@@ -65,7 +50,7 @@ The two DOIs below refer to version 1.8.1. For other releases, see the [citation
 | J-wave morphology | [Case groups, ECG figures, and changes in V6 morphology under rotation](https://doi.org/10.17632/myhw9rcjp3.3) |
 | Myocardial ischemia | [Distance matrices and geometric measurements](https://doi.org/10.17632/bxmbwc66yz.1), [Python scripts for curvature and perimeter analysis](https://doi.org/10.17632/32bxj3m9k9.1), and [deep learning pipeline and dataset](https://doi.org/10.17632/md6rryc3hy.3) |
 | Left bundle branch block | [QRS notching in two and three dimensions](https://doi.org/10.17632/62pgxgx4sb.1) |
-| Waveform segmentation | [Supplementary data and code for timing measurements in V1 and V6](https://doi.org/10.17632/s2cvjg4tzw.1) |
+| ECG waveform delineation | [Supplementary data and code for timing measurements in V1 and V6](https://doi.org/10.17632/s2cvjg4tzw.1) |
 | Three-dimensional real algebras | [Python and SymPy code for 185 exact symbolic checks](https://doi.org/10.17632/yg6brvrcw2.1) |
 
 ## Mathematical research and preprints
