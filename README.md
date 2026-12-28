@@ -1,6 +1,8 @@
 # Alejandro Jesús Bermejo Valdés
 
-[Personal website](https://ajbermejov.github.io/) | [ORCID](https://orcid.org/0000-0002-8407-487X) | [Google Scholar](https://scholar.google.com/citations?user=PV-v9-gAAAAJ&hl=en) | [ResearchGate](https://www.researchgate.net/profile/Alejandro-Bermejo-Valdes) | [LinkedIn](https://www.linkedin.com/in/alejandro-bermejo-40411b183/)
+[Personal website](https://ajbermejov.github.io/) | [Research](https://ajbermejov.github.io/research.html) | [Publications and data](https://ajbermejov.github.io/publications.html) | [Software](https://ajbermejov.github.io/software.html) | [CVs](https://ajbermejov.github.io/experience.html#cv) | [Contact](https://ajbermejov.github.io/contact.html)
+
+[ORCID](https://orcid.org/0000-0002-8407-487X) | [Google Scholar](https://scholar.google.com/citations?user=PV-v9-gAAAAJ&hl=en) | [ResearchGate](https://www.researchgate.net/profile/Alejandro-Bermejo-Valdes) | [LinkedIn](https://www.linkedin.com/in/alejandro-bermejo-40411b183/)
 
 <a name="computational-electrocardiography"></a>
 
