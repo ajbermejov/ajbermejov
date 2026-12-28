@@ -27,9 +27,9 @@ I study how ECG waveforms vary across leads. I developed [MULE-M](https://mule-m
 
 ## MULE-M
 
-MULE-M (*Multiscale Laboratory for Electrocardiology – Modeling*) has [20 interactive modules](https://ajbermejov.github.io/MULE-M/?lang=en) on cardiac electrophysiology, from single-cell action potentials to the 12-lead ECG.
+The [20 interactive modules](https://ajbermejov.github.io/MULE-M/?lang=en) in MULE-M (*Multiscale Laboratory for Electrocardiology – Modeling*) include simulations of cardiac action potentials and 12-lead ECGs.
 
-In the [model comparison](https://ajbermejov.github.io/forward-ecg-modeling.html#comparison), KCL 01 had the lower pooled root mean square error for leads I, II, and V1–V6. Gerach had the lower error across all 12 leads. The [replication protocol](https://mule-m.org/contribute.html#replication) describes how to repeat the comparison after omitting each recording in turn.
+For five PTB-XL recordings, KCL 01 had the lower pooled root mean square error for leads I, II, and V1–V6. Gerach had the lower pooled error when the [comparison](https://ajbermejov.github.io/forward-ecg-modeling.html#comparison) included all 12 leads. The [replication protocol](https://mule-m.org/contribute.html#replication) describes how to repeat the comparison after omitting each recording in turn.
 
 The [ventricular gradient exercise](https://ajbermejov.github.io/MULE-M/guia.html#svg-en) examines how changes in activation sequence affect the shape and net area of a bipolar signal. You can also [compare 88 pairs of simulated beats](https://ajbermejov.github.io/MULE-M/ord.html?lang=en#pairs) or [examine how three ventricular cell profiles affect the T wave](https://ajbermejov.github.io/MULE-M/identificabilidad.html?lang=en&mode=cell).
 
@@ -55,7 +55,7 @@ The two DOIs below refer to version 1.8.1. For other releases, see the [citation
 
 ## Mathematical research and preprints
 
-I study three-dimensional algebras with a multiplicative identity. My recent work gives criteria for determining when one such algebra can degenerate into another while the identity remains fixed.
+I study three-dimensional algebras with a multiplicative identity. I give criteria for determining when one such algebra can degenerate into another under changes of basis that fix the identity.
 
 - [Complex slices, inverses, and deformations of a three-dimensional real algebra](https://arxiv.org/abs/2610.12483)
 - [Orbit closures of three-dimensional unital algebras](https://arxiv.org/abs/2612.07050)
